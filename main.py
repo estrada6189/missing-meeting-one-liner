@@ -8,8 +8,8 @@ characters) to $MAKEFUN_OUTPUT_DIR/entry.txt, defaulting to
 import os
 
 LINE = (
-    "My neighbor's kid locked me on my balcony in a towel and charges "
-    "a cookie to let me back in."
+    "My neighbor's kid locked me on my own balcony in a towel, and he "
+    "charges one cookie per rescue."
 )
 
 

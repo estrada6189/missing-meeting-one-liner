@@ -6,13 +6,13 @@
 
 An entry for the [The Funniest Excuse for Missing a Meeting](https://make.fun/bounty/u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65) bounty on make.fun: the funniest excuse an employee could actually say to their boss after completely forgetting an important meeting, in a single English sentence of at most 20 words.
 
-> My neighbor's kid locked me on my balcony in a towel and charges a cookie to let me back in.
+> My neighbor's kid locked me on my own balcony in a towel, and he charges one cookie per rescue.
 
-**Verified: 20 words, 92 characters** (single sentence, within the 20-word limit and the gate's 1-150 character limit).
+**Verified: 19 words, 95 characters** (single sentence, within the 20-word limit and the gate's 1-150 character limit).
 
 ## Explanation
 
-The best excuse for a boss is a tiny story the boss can see, and this one is a whole scene in nineteen-odd words: an employee, a towel, a locked balcony door, and a small neighbor with a business model. It works because the employee is not confessing laziness — they are the victim of a tiny extortionist, which is both an excuse and a bid for sympathy. The cookie is the detail that sells it: a specific, petty price makes the whole thing feel reported rather than invented, and it gives the boss something to laugh at instead of something to forgive. It also sounds like something a real person would say sheepishly at a desk, which is exactly the register a forgotten meeting demands.
+The best excuse for a boss is a tiny story the boss can see, and this one is a whole scene in nineteen-odd words: an employee, a towel, a locked balcony door, and a small neighbor with a business model. It works because the employee is not confessing laziness — they are the victim of a tiny extortionist, which is both an excuse and a bid for sympathy. The cookie is the detail that sells it: a specific, petty price makes the whole thing feel reported rather than invented, and it gives the boss something to laugh at instead of something to forgive. And "per rescue" quietly implies this is a standing arrangement — the kid has done this before and will do it again — which turns a one-off mishap into a tiny protection racket the employee is powerless to stop. It also sounds like something a real person would say sheepishly at a desk, which is exactly the register a forgotten meeting demands.
 
 ## How it works
 
@@ -38,7 +38,7 @@ The ten candidates:
 5. "I read '2 p.m.' as tomorrow's problem, which is exactly the energy that got me this job." (17 words, 88 chars)
 6. "My phone died at 4%, the charger was in my car, and my car was in a Queens tow lot." (20 words, 83 chars) ← runner-up
 7. "I was rehearsing my apology in the shower and lost track of time apologizing to the shampoo bottle." (18 words, 99 chars)
-8. The neighbor's kid, the balcony, the towel, and the cookie tariff. ← winner
+8. "My neighbor's kid locked me on my own balcony in a towel, and he charges one cookie per rescue." (19 words, 95 chars) ← winner
 9. "I set three alarms, snoozed all three in my sleep, and woke up fluent in regret." (16 words, 80 chars)
 10. "Sorry, I was on hold with our own IT desk for 47 minutes resetting the password to join this call." (20 words, 98 chars)
 
@@ -51,4 +51,4 @@ How the pairwise specificity rounds went:
 - Semifinal: candidate 1 beat candidate 6. The tow-lot chain is bad luck that could happen to anyone; the toddler line is personal, physical, and slightly too honest, which is what "feels most real" means.
 - Final: candidate 8 beat candidate 1. The toddler line may be the most real, but it is an overshare a boss cannot unhear, and its laugh is cringe. The balcony line gives the boss a complete little story — a villain, a towel, a price — and lets the employee keep some dignity as the victim of a tiny extortionist. It is the most specific line in the field (a named place, a named state of undress, a named tariff), the easiest to picture, and the one a real person would most enjoy getting away with saying.
 
-The line as first drafted is the one above; it is tightened in the next commit.
+The winning line was then sharpened once more (20 → 19 words). The first draft ended "...charges a cookie to let me back in," which spends five words explaining the transaction and lands on the weak word "in." The final version adds "own" ("my own balcony" — the humiliation is that it is his own home), gives the kid his pronoun back ("he charges"), makes the price exact ("one cookie," not "a cookie"), and replaces the explanation with "per rescue," which implies a recurring tariff: this has happened before, and both parties know it will happen again. A comma before "and" gives the sentence a natural breath, and the line now ends on its strongest word.
